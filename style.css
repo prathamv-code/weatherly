@@ -1,0 +1,199 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+        -45deg,
+        #4facfe,
+        #00f2fe,
+        #43e97b,
+        #38f9d7
+    );
+
+    background-size:400% 400%;
+
+    animation:gradientMove 10s ease infinite;
+}
+
+@keyframes gradientMove{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+}
+
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.weather-card{
+
+    width:420px;
+
+    backdrop-filter:blur(15px);
+
+    background:rgba(255,255,255,0.15);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    border-radius:25px;
+
+    padding:30px;
+
+    color:white;
+
+    text-align:center;
+
+    box-shadow:
+    0 8px 32px rgba(0,0,0,0.2);
+}
+
+.weather-card h1{
+    margin-bottom:20px;
+}
+
+.search-box{
+
+    display:flex;
+
+    gap:10px;
+
+    margin-bottom:25px;
+}
+
+.search-box input{
+
+    flex:1;
+
+    padding:12px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:12px;
+}
+
+.search-box button{
+
+    padding:12px 20px;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    background:white;
+
+    color:#333;
+
+    font-weight:600;
+
+    transition:0.3s;
+}
+
+.search-box button:hover{
+
+    transform:translateY(-3px);
+
+    background:#f4f4f4;
+}
+
+.icon{
+
+    font-size:70px;
+
+    margin-bottom:10px;
+
+    animation:float 3s ease infinite;
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+#temp{
+
+    font-size:50px;
+
+    font-weight:600;
+
+    margin:10px 0;
+}
+
+#condition{
+
+    font-size:18px;
+
+    opacity:0.9;
+}
+
+.details{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-top:30px;
+}
+
+.detail-card{
+
+    width:48%;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,0.15);
+
+    transition:0.3s;
+}
+
+.detail-card:hover{
+
+    transform:scale(1.05);
+}
+
+.detail-card span{
+
+    font-size:25px;
+
+    display:block;
+
+    margin-bottom:8px;
+}
